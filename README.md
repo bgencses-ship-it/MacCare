@@ -140,6 +140,13 @@ MacCare/
 
 ---
 
+## Contributors
+
+- **Batuhan** ([@bgencses-ship-it](https://github.com/bgencses-ship-it)) — Creator & Maintainer
+- **Antigravity (Google DeepMind)** — AI Co-Author & SwiftUI / macOS Architecture
+
+---
+
 ## License
 
 Released under the [MIT License](LICENSE).
