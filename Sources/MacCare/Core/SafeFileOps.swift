@@ -165,7 +165,7 @@ enum SafeFileOps {
                 continue
             }
             do {
-                // Clear user immutable lock bit if set before removing (similar to CleanMyMac's removeFileAndHandleLock)
+                // Clear user immutable lock bit if set before removing
                 try? fm.setAttributes([.immutable: false], ofItemAtPath: check.resolved)
                 try fm.removeItem(at: url)
                 succeeded += 1

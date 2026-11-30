@@ -1,6 +1,6 @@
 import SwiftUI
 
-// MARK: - Living Ambient Background (CleanMyMac 5-style smooth drifting aurora orbs)
+// MARK: - Living Ambient Background (smooth drifting aurora orbs)
 struct LiveAmbientBackground: View {
     let module: CareModule
 

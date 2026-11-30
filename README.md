@@ -21,7 +21,7 @@
 
 ## Overview
 
-**MacCare** is a lightweight, transparent, CleanMyMac-inspired native macOS application built purely with Apple system frameworks (`SwiftUI`, `AppKit`, `Darwin/Mach`, `IOKit`, `CryptoKit`, `ServiceManagement`, `UserNotifications`).
+**MacCare** is a lightweight, transparent, native macOS maintenance and monitoring application built purely with Apple system frameworks (`SwiftUI`, `AppKit`, `Darwin/Mach`, `IOKit`, `CryptoKit`, `ServiceManagement`, `UserNotifications`).
 
 No Electron bloat, no background tracking, no paid subscriptions — just a fast Liquid Glass macOS utility you can inspect, trust, and compile yourself in seconds.
 
@@ -43,7 +43,7 @@ No Electron bloat, no background tracking, no paid subscriptions — just a fast
 | **Performance, RAM & Live Monitor** | Native Darwin/Mach & IOKit telemetry: animated circular gauges for **CPU, RAM, Disk, Battery**, live **CPU Sparkline**, live **Network ↓/↑ throughput** (`getifaddrs`), top CPU/RAM processes, plus 1-click **Free Up RAM** and optional **Deep Purge (Admin)**. |
 | **Protection & Persistence Audit** | Audits `LaunchAgents`, `LaunchDaemons`, `/Library/PrivilegedHelperTools`, and `crontab` with `codesign` Authority, `TeamIdentifier`, and **Hardened Runtime** verification — plus a static YARA-style regex & `CryptoKit.SHA256` file scanner. |
 | **Applications & Leftovers** | Lists installed apps with real native macOS icons, maps associated `~/Library/*` support/cache/preference files, and detects probable orphaned leftovers. |
-| **Native Menu Bar Widget** | CleanMyMac-style Menu Bar popover (`MenuBarExtra`) with 2×3 glass monitor cards, 1-click **Free Up RAM**, live network speed, CPU sparkline, and Top Consumers. Closing the main window hides MacCare from the Dock while keeping the Menu Bar active. |
+| **Native Menu Bar Widget** | Translucent dark Menu Bar popover (`MenuBarExtra`) with 2×3 glass monitor cards, 1-click **Free Up RAM**, live network speed, CPU sparkline, and Top Consumers. Closing the main window hides MacCare from the Dock while keeping the Menu Bar active. |
 | **Background Auto-Clean** | Configurable scheduled cleanup (`6h`, `Daily`, `3 Days`, `Weekly`) for safe caches/logs, optional **Launch at Login** (`SMAppService`), macOS completion notifications, and run history. |
 | **Live TR / EN Localization** | Switch seamlessly between **Türkçe** and **English** at runtime from the sidebar — no restart required. |
 

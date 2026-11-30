@@ -62,7 +62,7 @@ func renderIcon(size px: Int) -> Data? {
     ctx.fillPath()
     ctx.restoreGState()
 
-    // Clip to squircle for glossy CleanMyMac-style magenta/violet gradient
+    // Clip to squircle for glossy magenta/violet gradient
     ctx.saveGState()
     ctx.addPath(squircle)
     ctx.clip()

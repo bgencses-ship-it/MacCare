@@ -180,7 +180,7 @@ struct MenuBarPopoverView: View {
         }
     }
 
-    // Memory Card with 1-click "Boşalt / Free Up" button (CleanMyMac 5 Menu style)
+    // Memory Card with 1-click "Boşalt / Free Up" button
     private func memoryCard(_ h: HealthSnapshot) -> some View {
         let freeBytes = h.ramTotalBytes > h.ramUsedBytes ? h.ramTotalBytes - h.ramUsedBytes : 0
         return VStack(alignment: .leading, spacing: 7) {
